@@ -2,7 +2,7 @@
 
 A hands-on journey into Unix process management and systems programming using C.
 
-This repository contains my notes, code examples, experiments, and exercises while studying the [Unix Processes in C](https://www.youtube.com/playlist?list=PLfqABt5AS4FkW5mOn2Tn9ZZLLDwA3kZUY) course by CodeVault.
+This repository contains my code examples, experiments, and exercises while studying the [Unix Processes in C](https://www.youtube.com/playlist?list=PLfqABt5AS4FkW5mOn2Tn9ZZLLDwA3kZUY) course by CodeVault.
 
 ## Topics
 
