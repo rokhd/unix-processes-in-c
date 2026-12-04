@@ -15,14 +15,6 @@ This repository contains my notes, code examples, experiments, and exercises whi
 - Inter-Process Communication (IPC)
 - Pipes
 
-## Repository Structure
-
-- `lessons/` — Code examples and lesson notes
-- `docs/` — Technical documentation and concepts
-- `experiments/` — Hands-on Linux experiments
-- `exercises/` — Practice problems
-- `projects/` — Practical implementations
-
 ## Environment
 
 - OS: Linux
