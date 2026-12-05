@@ -1,4 +1,4 @@
-#Waiting for Processes in C
+# Waiting for Processes in C
 
 Learn how to wait for child processes to finish using the wait() system call in C.
 
